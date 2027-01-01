@@ -653,6 +653,11 @@ footer{padding:55px 0 28px;border-top:1px solid var(--line-strong);text-align:ce
 .card-caption{padding:12px 16px;font-family:var(--mono);font-size:0.76rem;color:var(--text-muted);display:flex;justify-content:space-between;background:rgba(6,11,18,0.8);border-top:1px solid var(--line)}
 .card-caption .zoom{color:var(--emerald-light);font-weight:600}
 @media(max-width:760px){.meta-grid{grid-template-columns:repeat(2,1fr)}.layer-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr}}
+
+.replica-box{position:absolute;bottom:100%;left:0;width:100%}
+.replica-link{width:2px;height:32px;margin:0 auto;background:linear-gradient(180deg,var(--sky-light),var(--emerald-light));box-shadow:0 0 10px var(--sky-glow)}
+@media(max-width:900px){.replica-box{position:static}}
+
 </style>
 </head>
 <body>
@@ -737,7 +742,7 @@ footer{padding:55px 0 28px;border-top:1px solid var(--line-strong);text-align:ce
           <span class="role-badge">Operating Systems</span>
           <span class="role-badge">Computer Networking</span>
         </div>
-        <p class="lead">Computer Science undergraduate building production-ready systems across software engineering, AI/ML, backend development, and data analytics, with a strong foundation in Python, system design, networking, operating systems, and DSA.</p>
+        <p class="lead">Computer Science undergraduate building production-ready systems across software engineering, AI/ML,AWS, backend development, and data analytics, with a strong foundation in Python, system design, networking, operating systems, and DSA.</p>
         <div class="hero-cta">
           <button class="btn-primary" onclick="scrollToSection('projects-section')">Explore My Work ↓</button>
         </div>
@@ -745,7 +750,7 @@ footer{padding:55px 0 28px;border-top:1px solid var(--line-strong);text-align:ce
           <div class="metric-item"><b>700+</b><span>LeetCode Solved</span></div>
           <div class="metric-item"><b>10+</b><span>Projects Built</span></div>
           
-          <div class="metric-item"><b>1500+</b><span>GitHub Contributions</span></div>
+          <div class="metric-item"><b>1000+</b><span>GitHub Contributions</span></div>
           <div class="metric-item"><b>5+</b><span>Hackathons</span></div>
           <div class="metric-item"><b>15+</b><span>Technologies</span></div>
           <div class="metric-item"><b>2027</b><span>B.Tech CSE</span></div>
@@ -853,6 +858,18 @@ footer{padding:55px 0 28px;border-top:1px solid var(--line-strong);text-align:ce
         <div class="timeline-row right" data-side="right">
           <div class="timeline-node-center">03</div>
           <div class="timeline-card-wrap">
+            <div class="replica-box">
+              <div class="node-card">
+                <div class="node-preview"><img src="assets/projects/project3.png" alt="Order Orchestration Showcase"></div>
+                <div class="node-cat">Project Replica · Showcase</div>
+                <div class="node-title">Event-Driven Order Orchestration System (Showcase)</div>
+                <p class="node-desc">Replica repository of the order orchestration project.</p>
+                <div class="node-actions">
+                  <a href="https://github.com/noohkhan7232/Event-Driven-Order-Orchestration-System-Showcase" target="_blank" rel="noopener" class="btn-secondary">Showcase GitHub 🔗</a>
+                </div>
+              </div>
+              <div class="replica-link"></div>
+            </div>
             <div class="node-card">
               <div class="node-preview"><img src="assets/projects/project3.png" alt="Event-Driven Order Orchestration System"></div>
               <div class="node-cat">Python Backend &amp; Microservices</div>
@@ -1011,8 +1028,8 @@ footer{padding:55px 0 28px;border-top:1px solid var(--line-strong);text-align:ce
     <!-- 06 / RESUME -->
     <section id="resume-section" class="section">
       <p class="section-label">Resume</p>
-      <h2 class="section-title">Official résumé &amp; qualifications.</h2>
-      <p class="section-lede">Preview my single-page PDF résumé or download a local copy directly.</p>
+      <h2 class="section-title">Official resume &amp; qualifications.</h2>
+      <p class="section-lede">Preview my single-page PDF resume or download a local copy directly.</p>
       <div class="resume-panel reveal-up">
         <div class="resume-info">
           <h3>Nooh Khan — Computer Science Engineer</h3>
@@ -1243,7 +1260,7 @@ function handleFormSubmit(e) {
   const email = document.getElementById('email').value;
   const msg   = document.getElementById('message').value;
   const body  = `Name: ${first} ${last}%0D%0AEmail: ${email}%0D%0A%0D%0AMessage:%0D%0A${encodeURIComponent(msg)}`;
-  window.location.href = `mailto:noohkhan6387@gmail.com?subject=Portfolio Inquiry from ${first} ${last}&body=${body}`;
+  window.location.href = `mailto:nooh.khan840@gmail.com?subject=Portfolio Inquiry from ${first} ${last}&body=${body}`;
 }
 
 /* ─── SCROLL ANIMATIONS (IntersectionObserver) ───────────── */
